@@ -1,0 +1,16 @@
+running develop
+running egg_info
+writing calculator.egg-info/PKG-INFO
+writing dependency_links to calculator.egg-info/dependency_links.txt
+writing entry points to calculator.egg-info/entry_points.txt
+writing requirements to calculator.egg-info/requires.txt
+writing top-level names to calculator.egg-info/top_level.txt
+reading manifest file 'calculator.egg-info/SOURCES.txt'
+writing manifest file 'calculator.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/rashraf/Desktop/hw_4/install/calculator/lib/python3.10/site-packages/calculator.egg-link (link to .)
+Installing calculator_client script to /home/rashraf/Desktop/hw_4/install/calculator/lib/calculator
+Installing calculator_server script to /home/rashraf/Desktop/hw_4/install/calculator/lib/calculator
+
+Installed /home/rashraf/Desktop/hw_4/build/calculator
+running symlink_data

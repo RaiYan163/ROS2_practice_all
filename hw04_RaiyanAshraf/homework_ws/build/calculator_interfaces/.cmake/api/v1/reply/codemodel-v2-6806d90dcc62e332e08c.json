@@ -1,0 +1,233 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-cb23e74e41f3d015d3ec.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				},
+				{
+					"build" : "calculator_interfaces__py",
+					"jsonFile" : "directory-calculator_interfaces__py-4d1503775ead27722d13.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/rashraf/Desktop/hw_4/build/calculator_interfaces/calculator_interfaces__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "calculator_interfaces",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_calculator_interfaces_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_calculator_interfaces_egg-82e445186a0b55d612eb.json",
+					"name" : "ament_cmake_python_build_calculator_interfaces_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_calculator_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_calculator_interfaces-cfafee1b98e104c67e00.json",
+					"name" : "ament_cmake_python_symlink_calculator_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces-984334591cadfd7b97cd.json",
+					"name" : "calculator_interfaces",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__cpp-24e7577d4123b40720dc.json",
+					"name" : "calculator_interfaces__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "calculator_interfaces__py::@10859bd128dc385fba5e",
+					"jsonFile" : "target-calculator_interfaces__py-a86c40fc4a750f8456da.json",
+					"name" : "calculator_interfaces__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_generator_c-d605bc6227b1ad4508ef.json",
+					"name" : "calculator_interfaces__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_generator_py-dd173633e39f98fdf6e6.json",
+					"name" : "calculator_interfaces__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_typesupport_c-35d442c1e0666ea60e8c.json",
+					"name" : "calculator_interfaces__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_typesupport_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_typesupport_c__pyext-91a5821be169e838ed62.json",
+					"name" : "calculator_interfaces__rosidl_typesupport_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_typesupport_cpp-0cafe2ae351b70f09725.json",
+					"name" : "calculator_interfaces__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_typesupport_fastrtps_c-68aeaf75efc3bdef3183.json",
+					"name" : "calculator_interfaces__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_typesupport_fastrtps_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_typesupport_fastrtps_c__pyext-fae1072c72dccf925c51.json",
+					"name" : "calculator_interfaces__rosidl_typesupport_fastrtps_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_typesupport_fastrtps_cpp-987f0110ad27a895f36e.json",
+					"name" : "calculator_interfaces__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_typesupport_introspection_c-fc694c586ad3a2011776.json",
+					"name" : "calculator_interfaces__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_typesupport_introspection_c__pyext::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_typesupport_introspection_c__pyext-40b5a6487ae02c4cfff3.json",
+					"name" : "calculator_interfaces__rosidl_typesupport_introspection_c__pyext",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces__rosidl_typesupport_introspection_cpp-366c06cb297f7da59abb.json",
+					"name" : "calculator_interfaces__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "calculator_interfaces_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-calculator_interfaces_uninstall-c52c9b5acb0703a2dbed.json",
+					"name" : "calculator_interfaces_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-55fab12f9cf1209d195f.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/rashraf/Desktop/hw_4/build/calculator_interfaces",
+		"source" : "/home/rashraf/Desktop/hw_4/src/calculator_interfaces"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

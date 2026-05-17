@@ -1,0 +1,58 @@
+Homework 7 — Run Instructions
+============================================================
+
+STEP 1 — BUILD
+============================================================
+cd ~/Desktop/hw6_ws
+colcon build --symlink-install
+source install/setup.bash
+
+
+STEP 2 — CONNECT JOYSTICK
+============================================================
+Make sure your joystick is physically connected via USB before launching.
+
+Verify it is detected:
+  ls /dev/input/js0
+
+(If that file does not exist, re-plug the joystick and check:
+  ls /dev/input/
+)
+
+
+STEP 3 — LAUNCH EVERYTHING (Part A + B)
+============================================================
+ros2 launch turtle_launch turtle_launch.py
+
+This will start:
+  - turtlesim_node
+  - joy_node (joystick)
+  - action_server
+  - joystick_controller
+  - mad_turtle_control (spawns mad_turtle automatically)
+  - action_client (starts automatically after a 3-second delay)
+
+Expected output / behavior:
+  - A turtlesim window opens with turtle1 at the center
+  - mad_turtle spawns at (8.0, 8.0) and moves autonomously
+  - After 3 seconds, the action client sends a "start" goal
+  - Joystick control becomes enabled
+  - Use the joystick to move turtle1 through these 4 waypoints:
+
+      Waypoint 1: (9.0, 9.0)  top-right
+      Waypoint 2: (2.0, 9.0)  top-left
+      Waypoint 3: (2.0, 2.0)  bottom-left
+      Waypoint 4: (9.0, 2.0)  bottom-right
+
+  - After Waypoint 4 is reached:
+      * joystick control is disabled
+      * action client prints the final pose and total time
+
+
+STEP 4 — LAUNCH WITH MULTI NODE RUNNER (Part C)
+============================================================
+ros2 launch turtle_launch multi_node_launch.py
+
+Same behavior as Step 3, but:
+  - joystick_controller and mad_turtle_control run in ONE process
+    (multi_node_runner) using a MultiThreadedExecutor.

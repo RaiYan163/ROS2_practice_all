@@ -1,0 +1,230 @@
+===============================================
+ROS2 Calculator - Testing Instructions
+===============================================
+
+OVERVIEW:
+This calculator system uses ROS2 Services for calculation requests and Topics for username communication.
+It supports 4 operations: +, -, *, /
+The decimal parameter controls output precision.
+
+===============================================
+STEP 1: BUILD THE PACKAGES
+===============================================
+
+1. Navigate to workspace:
+   cd ~/Desktop/hw_4
+
+2. Clean previous builds (if any):
+   rm -rf build install log
+
+3. Build the packages:
+   colcon build --symlink-install
+
+4. Source the workspace:
+   source install/setup.bash
+
+===============================================
+STEP 2: START THE SERVER
+===============================================
+
+Open Terminal 1 and run:
+
+   ros2 run calculator calculator_server
+
+Expected output:
+   [INFO] [calculator_demo]: Calculator Server has been started
+
+Keep this terminal running!
+
+===============================================
+STEP 3: TEST BASIC OPERATIONS
+===============================================
+
+Open Terminal 2 and source the workspace:
+   cd ~/Desktop/hw_4
+   source install/setup.bash
+
+Command format:
+   ros2 run calculator calculator_client "<username>" <a> <b> "<operation>"
+
+Test each operation:
+
+1. ADDITION:
+   ros2 run calculator calculator_client "Raiyan" 10 5 "+"
+   
+   Expected output (in Terminal 1 - Server):
+   [Raiyan] [Current Time: HH:MM:SS] [Displayed Decimal: 3]: Received a Input 10.0 + 5.0 that sent at HH:MM:SS. The calculation result is: 15.000
+
+2. SUBTRACTION:
+   ros2 run calculator calculator_client "Raiyan" 10 5 "-"
+   
+   Expected output:
+   Result: 5.000
+
+3. MULTIPLICATION:
+   ros2 run calculator calculator_client "Raiyan" 10 5 "*"
+   
+   Expected output:
+   Result: 50.000
+
+4. DIVISION:
+   ros2 run calculator calculator_client "Raiyan" 2 3 "/"
+   
+   Expected output:
+   Result: 0.667 (3 decimal places by default)
+
+===============================================
+STEP 4: TEST DECIMAL PARAMETER
+===============================================
+
+Open Terminal 3 and run:
+
+1. Check current parameter value:
+   ros2 param get /calculator_demo decimal
+   
+   Expected: Integer value is: 3
+
+2. Change decimal precision to 5:
+   ros2 param set /calculator_demo decimal 5
+   
+   Expected: Set parameter successful
+
+3. Test division again (in Terminal 2):
+   ros2 run calculator calculator_client "Raiyan" 2 3 "/"
+   
+   Expected output (in Terminal 1):
+   Result: 0.66667 (now 5 decimal places!)
+
+4. Change to 2 decimal places:
+   ros2 param set /calculator_demo decimal 2
+   
+5. Test again:
+   ros2 run calculator calculator_client "Raiyan" 2 3 "/"
+   
+   Expected output:
+   Result: 0.67 (now 2 decimal places!)
+
+===============================================
+STEP 5: TEST USERNAME FEATURE
+===============================================
+
+1. Try different usernames:
+   ros2 run calculator calculator_client "Alice" 100 25 "/"
+   ros2 run calculator calculator_client "Bob" 7 3 "*"
+   ros2 run calculator calculator_client "Charlie" 50 10 "-"
+
+2. Check server output - username should appear in brackets:
+   [Alice] [Current Time: ...] ...
+   [Bob] [Current Time: ...] ...
+   [Charlie] [Current Time: ...] ...
+
+===============================================
+STEP 6: VERIFY COMMUNICATION
+===============================================
+
+In Terminal 3, verify the system:
+
+1. List all running nodes:
+   ros2 node list
+   
+   Expected:
+   /calculator_client
+   /calculator_demo
+
+2. List all topics:
+   ros2 topic list
+   
+   Expected to see:
+   /username
+
+3. List all services:
+   ros2 service list
+   
+   Expected to see:
+   /calculate
+
+4. Check topic communication:
+   ros2 topic echo /username
+   
+   Then run the client in Terminal 2, you should see the username published.
+
+5. List all parameters:
+   ros2 param list
+   
+   Expected to see:
+   /calculator_demo:
+     decimal
+     use_sim_time
+
+===============================================
+STEP 7: TEST ERROR HANDLING
+===============================================
+
+1. Division by zero:
+   ros2 run calculator calculator_client "Test" 10 0 "/"
+   
+   Expected: Server logs error, returns 0.0
+
+2. Invalid operation:
+   ros2 run calculator calculator_client "Test" 10 5 "%"
+   
+   Expected: Server logs error, returns 0.0
+
+3. Missing arguments:
+   ros2 run calculator calculator_client "Test" 10
+   
+   Expected: Client shows usage error
+
+===============================================
+STEP 8: ADVANCED TESTING
+===============================================
+
+1. Test with decimal numbers:
+   ros2 run calculator calculator_client "Raiyan" 2.5 3.7 "+"
+   ros2 run calculator calculator_client "Raiyan" 10.5 2.5 "/"
+
+2. Test rapid requests:
+   Run multiple client commands quickly to test asynchronous handling
+
+3. Test parameter changes during operation:
+   - Set decimal to 1
+   - Run calculation
+   - Set decimal to 10
+   - Run same calculation
+   - Observe different outputs
+
+===============================================
+EXPECTED OUTPUT FORMAT
+===============================================
+
+Server output format:
+[<username>] [Current Time: HH:MM:SS] [Displayed Decimal: N]: Received a Input <a> <operation> <b> that sent at HH:MM:SS. The calculation result is: <result>
+
+Example:
+[Raiyan] [Current Time: 15:23:45] [Displayed Decimal: 3]: Received a Input 2.0 / 3.0 that sent at 15:23:44. The calculation result is: 0.667
+
+===============================================
+TROUBLESHOOTING
+===============================================
+
+Problem: "No executable found"
+Solution: Make sure you sourced the workspace:
+   source ~/Desktop/hw_4/install/setup.bash
+
+Problem: "Waiting for the server to be ready..."
+Solution: Make sure the server is running in Terminal 1
+
+Problem: Parameter not changing
+Solution: Make sure you're using the correct node name:
+   ros2 param set /calculator_demo decimal <value>
+
+Problem: Build errors
+Solution: Clean and rebuild:
+   cd ~/Desktop/hw_4
+   rm -rf build install log
+   colcon build --symlink-install
+   source install/setup.bash
+
+===============================================
+END OF TESTING INSTRUCTIONS
+===============================================

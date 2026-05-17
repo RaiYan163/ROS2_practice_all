@@ -1,0 +1,9 @@
+# Request
+string command
+---
+# Result
+turtlesim/Pose final_pose
+float64 total_time
+---
+# Feedback
+turtlesim/Pose current_pose

@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "calculator_interfaces__py",
+		"source" : "/home/rashraf/Desktop/hw_4/build/calculator_interfaces/calculator_interfaces__py"
+	}
+}

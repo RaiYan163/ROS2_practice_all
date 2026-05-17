@@ -1,0 +1,18 @@
+[0.253s] Invoking command in '/home/rashraf/Desktop/hw_4/build/calculator': PYTHONPATH=/home/rashraf/Desktop/hw_4/build/calculator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rashraf/Desktop/hw_4/install/calculator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rashraf/Desktop/hw_4/build/calculator/build --no-deps symlink_data
+[0.352s] running develop
+[0.406s] running egg_info
+[0.407s] writing calculator.egg-info/PKG-INFO
+[0.407s] writing dependency_links to calculator.egg-info/dependency_links.txt
+[0.407s] writing entry points to calculator.egg-info/entry_points.txt
+[0.407s] writing requirements to calculator.egg-info/requires.txt
+[0.407s] writing top-level names to calculator.egg-info/top_level.txt
+[0.408s] reading manifest file 'calculator.egg-info/SOURCES.txt'
+[0.408s] writing manifest file 'calculator.egg-info/SOURCES.txt'
+[0.409s] running build_ext
+[0.409s] Creating /home/rashraf/Desktop/hw_4/install/calculator/lib/python3.10/site-packages/calculator.egg-link (link to .)
+[0.410s] Installing calculator_client script to /home/rashraf/Desktop/hw_4/install/calculator/lib/calculator
+[0.410s] Installing calculator_server script to /home/rashraf/Desktop/hw_4/install/calculator/lib/calculator
+[0.410s] 
+[0.410s] Installed /home/rashraf/Desktop/hw_4/build/calculator
+[0.410s] running symlink_data
+[0.421s] Invoked command in '/home/rashraf/Desktop/hw_4/build/calculator' returned '0': PYTHONPATH=/home/rashraf/Desktop/hw_4/build/calculator/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rashraf/Desktop/hw_4/install/calculator/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/rashraf/Desktop/hw_4/build/calculator/build --no-deps symlink_data

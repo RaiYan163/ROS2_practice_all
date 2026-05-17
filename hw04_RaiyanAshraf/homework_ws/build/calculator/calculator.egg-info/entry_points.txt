@@ -1,0 +1,4 @@
+[console_scripts]
+calculator_client = calculator.calculator_client:main
+calculator_server = calculator.calculator_service:main
+

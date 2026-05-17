@@ -1,0 +1,23 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from calculator_interfaces/srv/Calculate.srv
+// generated code does not contain a copyright notice
+
+
+module calculator_interfaces {
+  module srv {
+    struct Calculate_Request {
+      double a;
+
+      double b;
+
+      string operation;
+
+      int64 client_time;
+    };
+    struct Calculate_Response {
+      double result;
+
+      int64 server_time;
+    };
+  };
+};
